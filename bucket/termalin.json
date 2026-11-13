@@ -1,5 +1,5 @@
 {
-    "version": "0.1.50",
+    "version": "0.1.51",
     "description": "Cross-platform SSH client with a built-in MCP server — safe SSH access for AI agents.",
     "homepage": "https://termal.in/",
     "license": "Freeware",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://termal.in/download/Termalin-Setup-0.1.50.exe",
-            "hash": "40d004535cb8341166fd7be6978f8094a271752cd0b3db564896d0f9baaaa1f2"
+            "url": "https://termal.in/download/Termalin-Setup-0.1.51.exe",
+            "hash": "4f4a64021ef748d4ea6e05fc659957f9c5b49125385d4c924d509a624b82a049"
         }
     },
     "innosetup": true,
